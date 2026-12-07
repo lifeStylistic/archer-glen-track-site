@@ -435,6 +435,7 @@ td .small,th .small{font-weight:400;letter-spacing:0;text-transform:none;opacity
 .edges p{margin:4px 0 0;font-size:15px}
 @media(max-width:860px){.edge-grid{grid-template-columns:1fr}}
 .two .tbl-wrap table.data{min-width:0}
+.rent-rev{margin-top:44px}.rent-rev h3{font:900 clamp(20px,2.6vw,26px)/1.15 var(--head);margin:0 0 var(--s-2);color:#fff}.rent-rev .bignums{margin-bottom:22px}.rent-rev td .small{color:#cfc7dc;font-size:13px}
 
 /* accent colours from the track colour */
 :root{--purple:#9e1b32;--purple-hi:#d0465f;--lavender:#f2d0d7}
