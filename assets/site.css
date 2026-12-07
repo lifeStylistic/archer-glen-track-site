@@ -426,6 +426,15 @@ details.lines summary::marker{color:var(--purple)}
 td .small,th .small{font-weight:400;letter-spacing:0;text-transform:none;opacity:.75}
 .opt-card .card-ph{display:block;width:calc(100% + 52px);max-width:none;height:auto;aspect-ratio:1544/642;object-fit:cover;margin:-28px -26px 20px}
 @media(max-width:380px){.opt-card .card-ph{width:calc(100% + 40px);margin:-24px -20px 18px}}
+.feas-sum{margin-top:var(--s-5);padding:var(--s-4) var(--s-5);background:#fff;border-left:4px solid var(--purple)}
+.feas-sum h3{font-size:17px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 var(--s-3)}
+.feas-sum ul{margin:0;padding-left:1.1em}.feas-sum li{margin:0 0 var(--s-2);line-height:1.5;max-width:80ch}
+.edge-grid{display:grid;grid-template-columns:minmax(0,1.2fr) 1fr;gap:var(--s-5);align-items:start;margin-top:var(--s-3)}
+.edges{margin:0;padding-left:1.4em}.edges li{margin:0 0 var(--s-3);line-height:1.45}.edges li::marker{font-weight:900;color:var(--purple)}
+.edges .st{display:inline-block;font:700 11px/1.4 var(--body);letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;margin-left:6px;border:1px solid var(--rule);background:#fff}
+.edges p{margin:4px 0 0;font-size:15px}
+@media(max-width:860px){.edge-grid{grid-template-columns:1fr}}
+.two .tbl-wrap table.data{min-width:0}
 
 /* accent colours from the track colour */
 :root{--purple:#9e1b32;--purple-hi:#d0465f;--lavender:#f2d0d7}
